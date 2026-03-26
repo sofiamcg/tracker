@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 import 'add_page.dart';
 import 'diary_page.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
   runApp(const MyApp());
 }
 
